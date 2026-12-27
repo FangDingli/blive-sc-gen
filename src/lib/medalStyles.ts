@@ -1,8 +1,9 @@
 /**
  * 粉丝牌等级 → 配色。
  * 数据来源：2026-06 实测记录（粉丝牌.xlsx / SC.txt）。
- * borderColor: 0.5px 描边色（::after 伪元素），gradient: 底色（同色值带 99 透明度）。
- * 普通牌与「大航海」变体在 21 级起出现分化；41 级起普通牌无采样，沿用大航海色。
+ * borderColor: 0.5px 描边色（::after 伪元素），gradient: 底色。
+ * 普通牌与「大航海」变体在 21 级起出现分化；41 级起普通牌无采样，沿用大航海色；
+ * 61~70 级仅采到一份样式，普通与大航海共用。
  */
 
 export interface MedalStyle {
@@ -45,6 +46,11 @@ const medalTiers: MedalTier[] = [
     max: 60,
     normal: solid('#EC4F6E99'),
     guard: { borderColor: '#F18087', gradient: '#EC4F6E99' },
+  },
+  {
+    min: 61,
+    max: 70,
+    normal: { borderColor: '#FFCE20', gradient: 'rgba(245, 131, 47, 0.8)' },
   },
 ]
 

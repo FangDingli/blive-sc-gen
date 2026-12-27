@@ -218,7 +218,7 @@ const onFileChange = async (e: Event) => {
           <NumberField
             v-model="config.medalLevel"
             :min="1"
-            :max="60"
+            :max="70"
             :step="1"
             :format-options="{ useGrouping: false }"
           >
